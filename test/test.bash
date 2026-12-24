@@ -56,9 +56,9 @@ check "nanだけの線" "点が少なすぎます" "{points: [{x: .nan}, {x: .na
 check "例外的な入力のあとの正円" "99.9点" "$(ellipse 1 1 360)"
 
 ### トピックの出力 ###
-timeout 30 ros2 topic echo --once /circle_score > /tmp/circle_score.log &
+timeout 30 ros2 topic echo --once /circle_score std_msgs/msg/Float32 > /tmp/circle_score.log &
 score_pid=$!
-timeout 30 ros2 topic echo --once /circle_advice > /tmp/circle_advice.log &
+timeout 30 ros2 topic echo --once /circle_advice std_msgs/msg/String > /tmp/circle_advice.log &
 advice_pid=$!
 sleep 5
 send "$(ellipse 100 100 360)"
