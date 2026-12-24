@@ -4,7 +4,7 @@
   <name>circle_drawing_trainer</name>
   <version>0.0.0</version>
   <description>マウスで描いた円を採点し、改善点を知らせるパッケージ</description>
-  <maintainer email="kingjoe.haruto@icloud.com">harkingjoe</maintainer>
+  <maintainer email="kingjoe.haruto@icloud.com">Haruto KINJO</maintainer>
   <license>BSD-3-Clause</license>
 
   <exec_depend>rclpy</exec_depend>
