@@ -27,6 +27,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'circle_scorer = circle_drawing_trainer.circle_scorer:main',
         ],
     },
 )
