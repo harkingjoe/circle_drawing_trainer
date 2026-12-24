@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: 2026 Haruto KINJO
+# SPDX-License-Identifier: BSD-3-Clause
+
+name: test
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    container: ros:jazzy
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ros2_ws/src/circle_drawing_trainer
+      - name: build and test
+        run: bash ./ros2_ws/src/circle_drawing_trainer/test/test.bash $GITHUB_WORKSPACE
